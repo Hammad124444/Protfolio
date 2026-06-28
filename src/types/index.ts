@@ -19,7 +19,7 @@ export interface Profile {
   summary: string;
   email: string;
   location: string;
-  avatar: string;
+  avatar: string | any;
   availableLabel: string;
   stats: Stat[];
   aboutHeadline: string;
