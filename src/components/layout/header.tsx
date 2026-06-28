@@ -24,13 +24,14 @@ export function Header() {
         aria-label="Main navigation"
       >
         <Link href="/" className="flex items-center gap-2.5 font-display text-xl font-bold tracking-tight">
-          <Image
-            src={profile.avatar}
-            alt={profile.name}
-            width={34}
-            height={34}
-            className="rounded-full border-2 border-border object-cover transition-colors hover:border-primary"
-          />
+          <div className="relative h-[34px] w-[34px] overflow-hidden rounded-full border-2 border-border transition-colors hover:border-primary">
+            <Image
+              src={profile.avatar}
+              alt={profile.name}
+              fill
+              className="object-cover"
+            />
+          </div>
           {profile.firstName}{" "}
           <span className="font-normal text-muted-foreground">{profile.lastName}</span>
         </Link>

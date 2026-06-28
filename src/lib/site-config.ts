@@ -4,7 +4,7 @@ export const siteConfig = {
   name: "Hammad Shabir",
   title: "Full-Stack Engineer | Web3 & Blockchain Architect | AWS Serverless Specialist",
   description:
-    "Full-Stack Engineer with 4+ years of experience in Web3 ecosystems (Solana & EVM), blockchain development, smart contracts, and AWS serverless architectures.",
+    "Full-Stack Engineer with 6+ years of experience in Web3 ecosystems (Solana & EVM), blockchain development, smart contracts, and AWS serverless architectures.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://hammadshabir.dev",
   ogImage: "/og-image.svg",
   creator: "@hammadshabir",
@@ -23,7 +23,7 @@ export const siteConfig = {
 export const navLinks: NavLink[] = [
   { label: "About", href: "#about" },
   { label: "Experience", href: "#experience" },
-  { label: "Collabs", href: "#brands" },
+  // { label: "Collabs", href: "#brands" },
   { label: "Testimonial", href: "#testimonial" },
   { label: "Contact", href: "#contact", cta: true },
 ];

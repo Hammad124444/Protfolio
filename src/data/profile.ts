@@ -1,4 +1,5 @@
 import type { Profile } from "@/types";
+import ProfilePicture from "./Profile.png";
 
 export const profile: Profile = {
   name: "Hammad Shabir",
@@ -12,15 +13,15 @@ export const profile: Profile = {
     line3: "& web3 ecosystems",
   },
   summary:
-    "Highly accomplished Full-Stack Engineer with 4+ years of experience in designing, developing, and deploying scalable web applications and enterprise solutions. Specializing in Web3 ecosystems (Solana & EVM), I have a proven track record in blockchain development, smart contracts, and decentralized applications.",
+    "I help startups and businesses transform ideas into high-performance web, mobile, and Web3 products. From intuitive user interfaces to scalable backend systems and smart contracts, I build solutions that are secure, reliable, and ready for growth..",
   email: "hh2714187@gmail.com",
   location: "Lahore, Pakistan",
-  avatar: "/avatar-placeholder.svg",
+  avatar: ProfilePicture || "https://avatars.githubusercontent.com/u/2714187?v=4",
   availableLabel: "Open to Opportunities",
   stats: [
-    { value: "4+", label: "Years of Experience" },
-    { value: "10+", label: "Projects Delivered" },
-    { value: "4", label: "Awards Won" },
+    { value: "6+", label: "Years of Experience" },
+    { value: "30+", label: "Projects Delivered" },
+    { value: "7+", label: "Awards Won" },
   ],
   aboutHeadline:
     "Full-Stack Engineer specializing in Web3 ecosystems and AWS serverless architectures.",
@@ -30,8 +31,8 @@ export const profile: Profile = {
       boldParts: ["Hammad Shabir"],
     },
     {
-      text: "I've worked with Arhamsoft, Hivellos, Project Seed, Myro, HNW, and ShitCoinX — building NFT marketplaces, cross-chain bridges, DeFi protocols, and hybrid Web2/Web3 applications with secure authentication.",
-      boldParts: ["Arhamsoft", "Hivellos", "Project Seed", "Myro", "HNW", "ShitCoinX"],
+      text: "I've worked with Hivellos, Project Seed, Myro, HNW, and ShitCoinX — building NFT marketplaces, cross-chain bridges, DeFi protocols, and hybrid Web2/Web3 applications with secure authentication.",
+      boldParts: ["Hivellos", "Project Seed", "Myro", "HNW", "ShitCoinX"],
     },
     {
       text: "My work spans Solana and EVM blockchains, MERN and Next.js stacks, AWS Lambda and Amplify, and secure authentication with AWS Cognito. I'm passionate about delivering high-quality, innovative solutions in fast-paced environments.",
@@ -82,7 +83,7 @@ export const profile: Profile = {
       icon: "🏆",
       title: "Award-Winning Engineer",
       description:
-        "Received 4 consecutive awards (Employee of the Month, Rising Star, Best Performance of the Year, Best Team Player) for outstanding contributions.",
+        "Received 7+ consecutive awards (Employee of the Month, Rising Star, Best Performance of the Year, Best Team Player) for outstanding contributions.",
     },
   ],
   openToWorkRoles: [

@@ -3,7 +3,7 @@ import type { Experience } from "@/types";
 export const experiences: Experience[] = [
   {
     id: "exp-1",
-    company: "Arhamsoft (Pvt) Ltd",
+    company: "Tech Company",
     meta: "Full-Time · Nov 2021 – Present",
     position: "Software Engineer – Full-Stack Developer",
     description:

@@ -15,9 +15,9 @@ export default function HomePage() {
       <HeroSection />
       <AboutSection />
       <ExperienceSection />
-      <BrandsSection />
+      {/* <BrandsSection /> */}
       <TestimonialsSection />
-      <ContentSection />
+      {/* <ContentSection /> */}
       <ProjectsSection />
       <WritingSection />
       <OpenToWorkSection />
