@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <rect width="800" height="450" fill="#111"/>
+  <rect x="100" y="100" width="600" height="250" rx="12" fill="#1a1a1a" stroke="#333"/>
+  <text x="400" y="240" text-anchor="middle" fill="#6366f1" font-family="system-ui" font-size="20" font-weight="600">DeFi Yield Optimizer</text>
+</svg>
