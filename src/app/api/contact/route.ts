@@ -2,8 +2,6 @@ import { NextResponse } from "next/server";
 import { contactFormSchema } from "@/lib/validations";
 import { Resend } from "resend";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function POST(request: Request) {
   try {
     const body = await request.json();
@@ -17,6 +15,9 @@ export async function POST(request: Request) {
     }
 
     const { name, email, subject, message } = result.data;
+
+    // Initialize Resend only when API is called
+    const resend = new Resend(process.env.RESEND_API_KEY);
 
     // Send email using Resend
     const { data, error } = await resend.emails.send({

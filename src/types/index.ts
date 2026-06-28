@@ -1,3 +1,5 @@
+import type { StaticImageData } from "next/image";
+
 export interface SocialLink {
   name: string;
   handle: string;
@@ -19,7 +21,7 @@ export interface Profile {
   summary: string;
   email: string;
   location: string;
-  avatar: string | any;
+  avatar: string | StaticImageData;
   availableLabel: string;
   stats: Stat[];
   aboutHeadline: string;
